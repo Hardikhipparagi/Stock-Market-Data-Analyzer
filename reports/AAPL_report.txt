@@ -1,0 +1,13 @@
+
+Stock Analysis Report
+=====================
+
+Ticker: AAPL
+
+Average Daily Return: 0.0003
+
+Volatility: 0.0081
+
+Highest Price: 293.32
+
+Lowest Price: 123.05
